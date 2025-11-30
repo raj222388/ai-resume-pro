@@ -4,7 +4,7 @@ import { useAuth } from "@/lib/auth";
 import { supabase } from "@/integrations/supabase/client";
 import { Button } from "@/components/ui/button";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { ArrowLeft, Download, Save } from "lucide-react";
+import { ArrowLeft, Download, Save, Target } from "lucide-react";
 import { toast } from "sonner";
 import ResumeTemplate from "@/components/ResumeTemplate";
 import ResumeEditor from "@/components/ResumeEditor";
@@ -168,6 +168,14 @@ const Editor = () => {
           </div>
           
           <div className="flex items-center gap-2">
+            <Button
+              variant="outline"
+              onClick={() => navigate(`/ats-analyzer/${id}`)}
+            >
+              <Target className="w-4 h-4 mr-2" />
+              ATS Score
+            </Button>
+            
             <Select value={templateId} onValueChange={setTemplateId}>
               <SelectTrigger className="w-[180px]">
                 <SelectValue placeholder="Select template" />
