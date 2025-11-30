@@ -1,0 +1,4 @@
+project_id = "hgajqwpfsdxaqemqlurf"
+
+[functions.generate-resume]
+verify_jwt = true
