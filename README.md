@@ -1,5 +1,7 @@
 # AI Resume Pro
 
+[![Build and quality checks](https://github.com/raj222388/ai-resume-pro/actions/workflows/ci.yml/badge.svg)](https://github.com/raj222388/ai-resume-pro/actions/workflows/ci.yml)
+
 A résumé-focused web application with a dashboard, builder, editor, and applicant tracking system (ATS) analyzer interface.
 
 ## Application structure
@@ -106,3 +108,7 @@ To connect a domain, navigate to Project > Settings > Domains and click Connect 
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
 
+
+## Continuous integration
+
+GitHub Actions runs the locked dependency install, production build, and lint checks on main-branch pushes and pull requests. See the [latest check results](https://github.com/raj222388/ai-resume-pro/actions/workflows/ci.yml) for actual status. A successful build does not establish backend security or end-to-end functionality.
