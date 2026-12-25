@@ -1,4 +1,38 @@
-# Welcome to your Lovable project
+# AI Resume Pro
+
+A résumé-focused web application with a dashboard, builder, editor, and applicant tracking system (ATS) analyzer interface.
+
+## Application structure
+
+- Résumé dashboard
+- Builder and individual résumé editor
+- ATS analyzer interface
+- Authentication
+
+### Main routes
+
+- `/dashboard` — résumé dashboard
+- `/builder` — builder
+- `/editor/:id` — résumé editor
+- `/ats-analyzer/:id` — ATS analyzer
+- `/auth` — sign-in
+
+## Local development
+
+```bash
+git clone https://github.com/raj222388/ai-resume-pro.git
+cd ai-resume-pro
+npm ci
+npm run dev
+```
+
+To build the application, run `npm run build`. For lint checks, run `npm run lint`.
+
+Configure the environment for your own authorized backend before testing connected functionality. Never commit service-role keys, private credentials, or other secrets.
+
+> The routes listed above are documented from the source code; end-to-end runtime behavior has not been verified in this documentation update.
+
+## Development workflow
 
 ## Project info
 
@@ -71,3 +105,4 @@ Yes, you can!
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+
